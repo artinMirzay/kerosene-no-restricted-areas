@@ -2,7 +2,7 @@
 
 <img width="1459" height="721" alt="image" src="https://github.com/user-attachments/assets/b2f74380-631b-4f4a-a75b-0dd0c756b8fb" />
 
-A [Kerosene](https://kerosene.gg) addon. In some places (the neighbourhood around a story house, its rooms and stairs)
+A [Kerosene](https://kerosene.gg) addon. In some places (the neighbourhood around a story house, its rooms, in nightclubs, etc)
 the game keeps you from most of what you can do elsewhere: your gun is put away and can't be drawn or aimed (an X or a
 blue crosshair), tenants, story characters and the house can't be shot or fought, nothing can be thrown, cars nearby
 can't be stolen ("too close to the neighbourhood"), and in the rooms you can only walk. This addon lifts those limits,
