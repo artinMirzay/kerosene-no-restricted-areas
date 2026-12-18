@@ -63,9 +63,9 @@ speed curve to whichever set them first.
 
 ## Known limits
 
-- 1.0.2.1 only. Tried in game around a story house, its rooms and stairs while this was part of Kerosene; clubs, shops
-  and other venues not yet (a venue's own script may still take your gun away). The addon build itself has not been
-  tried in game yet.
+- 1.0.2.1 only. Tried in game around a story house, its rooms and stairs, and in nightclubs; shops and other venues
+  not yet (a venue's own script may still take your gun away). The addon's last change (a muted ped's later lines cut,
+  and a cheaper search for it) isn't tried in game yet.
 - While Use Weapons is on, every limit of the player's area-lock words is lifted, not only the combat ones. While
   Attack Anyone is on, peds can be hurt by anyone, not only by you (their immunity checks don't say who the attacker
   is). A ped you aim at or shoot loses its protections for good (the game may set them again later), even after the
