@@ -36,8 +36,8 @@ The switches are saved between sessions in `mods\Kerosene\addons\io.github.artin
 | **Attack Anyone** | on | Tenants and story characters can be shot, fought and killed, and the house shot. Off: the game keeps protecting them. |
 | **Spare Story Characters** | on | Jason or Lucia (whoever you aren't) and your group keep their protection, so the story can't end in Wasted. |
 | **Steal Cars** | on | Take cars near the neighbourhood, where the game says you're too close to it. |
-| **Status** | | Whether the game's checks are lifted, and how often they've been since the game started. |
 | **Sprint Indoors** | off | Under *Movement*: the game's normal outdoor movement and speed in rooms and walk-only areas, with your own sprint binding and stick. Scripted actions can still restrict movement. |
+| **Status** | | At the bottom: whether the game's checks are lifted, and how often they've been since the game started. |
 
 Kerosene's *Turn Everything Off* switches both off.
 
@@ -70,11 +70,13 @@ speed curve to whichever set them first.
   option is off.
 - Spare Story Characters spares the other lead and your group, not every mission ally. Throwing can start slowly in a
   room, and a tenant can take more shots than a passer-by.
-- A tenant or story character you hurt or kill is muted (its lines were written for a friendly scene); street peds
-  aren't. Whether that also silences a hurt ped's pain sounds isn't known yet.
+- A tenant or story character you hurt or kill is muted (its lines were written for a friendly scene): the line it is
+  saying is cut, and so is any line it starts while muted; street peds aren't. Each cut comes up to a tenth of a second
+  late, so the start of a line can still be heard. Whether this also silences a hurt ped's pain sounds isn't known yet.
 - Fighting them: attack without locking on. Locking on still gives the game's social options (taunt, defuse), as with
-  any ped that isn't hostile. With Spare Story Characters off, the other lead can be shot and hit by a thrown knife but
-  not punched.
+  any ped that isn't hostile. With Spare Story Characters off, the other lead (Jason or Lucia) can be shot, hit by a
+  thrown knife and fought, except while they're with you through the game's meet-up: then they can't be punched or
+  fought (shooting and knives still work). Tried with Jason.
 - The parts' switches are split by what each check was seen doing; each one alone isn't tried in game yet. With Use
   Weapons off and Attack Anyone on, guns may stay put away in the rooms.
 - Another mod that hooks the same routines (bbc-mods' Free Combat, or Kerosene's own No Restricted Areas) changes

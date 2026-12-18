@@ -40,14 +40,17 @@ Ped me();
 bool exists(const Entity& e);
 Vector3 coords(const Entity& e);
 Entity aimedEntity();                                // what you free-aim at, or none
-std::vector<Ped> nearbyPeds(float radius, int max);  // other peds within RADIUS metres of you, none of them a player
+// Every ped's handle from the game's pool (ViceHook's worldGetAll, 0.14.0 and later; no natives): up to CAP into OUT,
+// and how many there are (more than CAP when OUT was too small). -1 without worldGetAll.
+int allPeds(Entity* out, int cap);
 bool nativeOk(uint64_t id);                          // this game has the native
 uint64_t pedObject(const Ped& p);                    // the ped's CPed*, or 0 (the game's resolver, its first bytes checked)
 }  // namespace game
 
 // No Restricted Areas (restricted.cpp): its switches, ticked every frame.
 namespace restricted {
-void addItems(KeroMenu page);
+void addItems(KeroMenu page);   // its switches
+void addStatus(KeroMenu page);  // its Status row (the page's last)
 void tick(double now);
 void off();                       // Turn Everything Off: switched off, its row too
 void stop();                      // the addon stops: switched off (no menu calls)

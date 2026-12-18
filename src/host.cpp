@@ -103,24 +103,7 @@ Entity aimedEntity() {
     return target;
 }
 
-std::vector<Ped> nearbyPeds(float radius, int max) {
-    std::vector<Ped> out;
-    const Ped self = me();
-    if (!self.valid() || max <= 0) return out;
-    static Entity s_all[1024];
-    const int n = host::worldPeds(s_all, int(sizeof s_all / sizeof s_all[0]));
-    if (n <= 0) return out;
-    const Vector3 c = coords(self);
-    const int count = n < int(sizeof s_all / sizeof s_all[0]) ? n : int(sizeof s_all / sizeof s_all[0]);
-    for (int i = 0; i < count && int(out.size()) < max; ++i) {
-        const Entity& e = s_all[i];
-        if (!e.valid() || e == self || !ENTITY::DOES_ENTITY_EXIST(e) || PED::IS_PED_A_PLAYER(e)) continue;
-        const Vector3 p = coords(e);
-        const float dx = p.x - c.x, dy = p.y - c.y, dz = p.z - c.z;
-        if (dx * dx + dy * dy + dz * dz <= radius * radius) out.push_back(e);
-    }
-    return out;
-}
+int allPeds(Entity* out, int cap) { return host::worldPeds(out, cap); }
 
 bool nativeOk(uint64_t id) { return nativeExists(id) != FALSE; }
 

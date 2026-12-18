@@ -70,6 +70,7 @@ KEROSENE_EXPORT int32_t KEROSENE_CALL kerosene_addon_init(const KeroseneApiV1* a
     if (!page) return KEROSENE_ERROR;
     restricted::addItems(page);
     indoorSprint::addItems(page);
+    restricted::addStatus(page);  // the very bottom
     if (api->game_build != KEROSENE_GAME_BUILD)
         util::log("game build %u isn't " KEROSENE_GAME_BUILD_STR ": both switches will say they aren't available",
                   api->game_build);
