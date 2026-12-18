@@ -1,6 +1,6 @@
 # No Restricted Areas
 
-<img width="1288" height="1010" alt="{5D981876-3856-4F61-8A3C-2234ECE47B48}" src="https://github.com/user-attachments/assets/dc0f1120-3040-4330-a196-08b50508b190" />
+<img width="1459" height="721" alt="image" src="https://github.com/user-attachments/assets/b2f74380-631b-4f4a-a75b-0dd0c756b8fb" />
 
 A [Kerosene](https://kerosene.gg) addon. In some places (the neighbourhood around a story house, its rooms and stairs)
 the game keeps you from most of what you can do elsewhere: your gun is put away and can't be drawn or aimed (an X or a
