@@ -1,5 +1,5 @@
 # No Restricted Areas
-
+No longer needed as the main mod has it by default now in update 0.14.0 Alpha 
 <img width="1459" height="721" alt="image" src="https://github.com/user-attachments/assets/b2f74380-631b-4f4a-a75b-0dd0c756b8fb" />
 
 A [Kerosene](https://kerosene.gg) addon. In some places (the neighbourhood around a story house, its rooms, in nightclubs, etc)
